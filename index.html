@@ -866,6 +866,31 @@
     <h2>Publications</h2>
 
     <article class="pub reveal">
+      <p class="title">In Sync, In Order: Synchronized Monotone Phases for Ordinal Contrastive Learning</p>
+      <p class="authors"><b>Nagham Omar</b>, Avigdor Gal</p>
+      <span class="venue pending">Preprint</span>
+      <span class="note">arXiv 2026</span>
+      <div class="actions">
+        <button class="abs-toggle" type="button" aria-expanded="false" aria-controls="abs-syncord">Abstract</button>
+        <a href="https://naghamo.github.io/syncord.io/"><i class="fa-solid fa-globe" aria-hidden="true"></i>Paper page</a>
+        <a href="https://arxiv.org/abs/2612.31693"><i class="fa-regular fa-file-lines" aria-hidden="true"></i>Paper</a>
+        <a href="https://github.com/naghamo/SyncOrd"><i class="fa-brands fa-github" aria-hidden="true"></i>Code</a>
+      </div>
+      <div class="abstract" id="abs-syncord">
+        <div>
+          <p>
+            We propose SyncOrd, a training pipeline for any ordinal contrastive loss that keeps the
+            label order in both the representation and the predictions. It trains the encoder and
+            a monotone classifier in phases that end at a plateau, switching once or back and forth,
+            and rolls each module back to its most ordinal state. Across eight image datasets, five
+            losses and five frozen backbones, it lowers mean absolute error and raises the rank
+            correlation between embedding and label distances in all 25 loss-backbone pairs.
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <article class="pub reveal">
       <p class="title">AltRA-Test: An Alternative Annotator Test for LLM Judges Without Shared Annotators</p>
       <p class="authors"><b>Nagham Omar</b>, Rotem Dror, Almog Gueta, Avigdor Gal, Roi Reichart, Nitay Calderon</p>
       <span class="venue">ICLR 2027</span>
